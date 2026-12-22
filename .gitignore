@@ -1,0 +1,17 @@
+# KiCad local/temporary files
+*.lck
+~*
+fp-info-cache
+*-backups/
+*.bak
+*.tmp
+
+# Local backup folders
+_restore_backup_*/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Local editor history
+.history/
